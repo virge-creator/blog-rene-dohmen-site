@@ -8,7 +8,7 @@ thumbnail: '/images/posts/plecky-coco-worlds-and-a-jetpack/coco.png'
 status: 'published'
 ---
 
-*Part 4 of the Plecky series. Part 1: [a plectrum with rock hair](/plecky-a-plectrum-with-rock-hair/). Part 2: [MIDI, calibration, iPad and Windows](/plecky-midi-calibration-ipad-and-windows/). Part 3: [LAN party, stars and Android](/plecky-lan-party-stars-and-android/).*
+*Part 4 of the Plecky series. Part 1: [a plectrum with rock hair](/plecky-a-plectrum-with-rock-hair/). Part 2: [MIDI, calibration, iPad and Windows](/plecky-midi-calibration-ipad-and-windows/). Part 3: [LAN party, stars and Android](/plecky-lan-party-stars-and-android/). Part 5: [chases, roadies and real music](/plecky-chases-roadies-and-real-music/).*
 
 Every week a whole bunch of amendments and bug fixes comes out of Plecky. Last weekend alone: 30 commits. A dog, a glitter guitar, a jetpack, fireworks, seven new levels and a menu with worlds. The code isn't the bottleneck anymore, testing is. So the kids and I have work to do.
 
