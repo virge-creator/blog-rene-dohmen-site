@@ -50,6 +50,8 @@ The title screen now plays "Plecky, Hit the Line" and the avatar gallery plays "
 
 And the first real level song: **Hell Is Waking**, 188 BPM death metal. It replaces Grinder, the placeholder level from last week.
 
+Full disclosure: these songs are made with [Suno](https://suno.com). That's a quick way to get proper songs into the game and test the whole pipeline, way better than my synth placeholders. But the plan is real bands.
+
 To get a song into the game I needed a tool. So now there is **Plecky Loops**: a separate desktop app (Rust, Mac and Windows) that opens one long recording, puts a bar grid on it and cuts it into 4- or 8-bar loops and breaks. You can listen to every transition before you export, so you hear exactly the hard cut the game will make at a checkpoint. It exports the WAVs plus a `loops.toml` that the level generator reads.
 
 ![Plecky Loops with Hell Is Waking cut into 4-bar pieces](/images/posts/plecky-chases-roadies-and-real-music/loops.png)
@@ -86,5 +88,19 @@ The customizer got **themes**, again in that Worms / Team17 spirit: Cowboy, Astr
 - the first real song in a level, and real music in the menus
 - Plecky Loops to turn recordings into loops
 - version 0.5.0, on macOS, Windows, Linux, iPad, iPhone and Android
+
+## Calling all metal bands
+
+So we're going to look for metal bands who want to work together on this. Every world in Plecky is a genre: rock, metal, blues rock, death metal, thrash, and more to come. Every level is built on the loops of one song, and the bosses at the end of each world are band members.
+
+What we're looking for:
+
+- bands that play rock, metal, death metal, thrash, stoner, grunge... the heavier the better
+- songs, or separate stems (drums, bass, guitars), at a steady tempo
+- maybe a few short extras for the effects: an explosion, a drum roll, a dubstep intro
+
+What you get: your music in a game, your band in the credits, and who knows, maybe your drummer as the next roadie boss.
+
+Interested, or do you know a band that would be? Send me a message on [LinkedIn](https://www.linkedin.com/in/renedohmen/).
 
 Next: more songs through Plecky Loops, so the placeholder synths can go one by one.
