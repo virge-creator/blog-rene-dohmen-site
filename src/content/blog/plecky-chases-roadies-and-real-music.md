@@ -38,7 +38,7 @@ Plecky fights back Worms style. A **bazooka** fires on every beat by itself. Cra
 
 ![Rex Riot, the Rock roadie](/images/posts/plecky-chases-roadies-and-real-music/rex.png)
 
-![Grim Reaper at 190 BPM, a crate coming down](/images/posts/plecky-chases-roadies-and-real-music/grim.png)
+![Grim Reaper, the Death Metal roadie](/images/posts/plecky-chases-roadies-and-real-music/grim.png)
 
 After the first play test: way too hard, and the bosses didn't move at all. So now the roadie comes off his stage and walks around, round 1 has rest bars, there's a yellow flash just before he fires, and you have hearts instead of dying from one hit. On touch there are now two buttons: FIRE and SWAP.
 
