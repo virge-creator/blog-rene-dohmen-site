@@ -12,6 +12,8 @@ status: 'published'
 
 Another busy week. Every world now ends with two boss levels, Plecky got a bazooka, there's a tool to turn a recording into game loops, and the first real songs are in the game. Plecky is at version 0.5.0 now.
 
+**Update:** Plecky has its own site now: [plecky-rhythm-platformer.com](https://plecky-rhythm-platformer.com). With the trailer, and you can sign up there for the public test.
+
 ![The title screen, now with the menu song playing](/images/posts/plecky-chases-roadies-and-real-music/title.png)
 
 ## End level 1: the chase
@@ -101,6 +103,6 @@ What we're looking for:
 
 What you get: your music in a game, your band in the credits, and who knows, maybe your drummer as the next roadie boss.
 
-Interested, or do you know a band that would be? Send me a message on [LinkedIn](https://www.linkedin.com/in/renedohmen/).
+Interested, or do you know a band that would be? Sign up on [plecky-rhythm-platformer.com/bands](https://plecky-rhythm-platformer.com/bands/) or send me a message on [LinkedIn](https://www.linkedin.com/in/renedohmen/).
 
 Next: more songs through Plecky Loops, so the placeholder synths can go one by one.
