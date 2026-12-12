@@ -8,7 +8,7 @@ thumbnail: '/images/posts/plecky-chases-roadies-and-real-music/rex.png'
 status: 'published'
 ---
 
-*Part 5 of the Plecky series. Part 1: [a plectrum with rock hair](/plecky-a-plectrum-with-rock-hair/). Part 2: [MIDI, calibration, iPad and Windows](/plecky-midi-calibration-ipad-and-windows/). Part 3: [LAN party, stars and Android](/plecky-lan-party-stars-and-android/). Part 4: [Coco, worlds and a jetpack](/plecky-coco-worlds-and-a-jetpack/).*
+*Part 5 of the Plecky series. Part 1: [a plectrum with rock hair](/plecky-a-plectrum-with-rock-hair/). Part 2: [MIDI, calibration, iPad and Windows](/plecky-midi-calibration-ipad-and-windows/). Part 3: [LAN party, stars and Android](/plecky-lan-party-stars-and-android/). Part 4: [Coco, worlds and a jetpack](/plecky-coco-worlds-and-a-jetpack/). Part 6: [a website and the App Store](/plecky-a-website-and-the-app-store/).*
 
 Another busy week. Every world now ends with two boss levels, Plecky got a bazooka, there's a tool to turn a recording into game loops, and the first real songs are in the game. Plecky is at version 0.5.0 now.
 
